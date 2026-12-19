@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=modal_wand
+X-KDE-Manual=Manual.html
+X-Python-2-Compatible=false
+Name=Fuzzy Wand
+Comment=Select similar colors with live previews and adjustable fuzziness and sharpness

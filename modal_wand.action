@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ActionCollection version="2" name="Scripts">
+  <Actions category="Scripts">
+    <text>Fuzzy Wand</text>
+    <Action name="modal_wand_start">
+      <text>Fuzzy Wand</text>
+      <toolTip>Sample a color and adjust the selection</toolTip>
+      <shortcut>Ctrl+Alt+W</shortcut>
+      <isCheckable>false</isCheckable>
+    </Action>
+    <Action name="modal_wand_settings">
+      <text>Fuzzy Wand Settings…</text>
+      <toolTip>Configure selection defaults, sensitivity and previews</toolTip>
+      <shortcut></shortcut>
+      <isCheckable>false</isCheckable>
+    </Action>
+  </Actions>
+</ActionCollection>
